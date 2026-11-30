@@ -1,4 +1,4 @@
-# Aerron Sander V. Gumarao
+<img width="1732" height="98" alt="image" src="https://github.com/user-attachments/assets/448fb7e5-c661-4d2e-9006-0038cca41c7a" /># Aerron Sander V. Gumarao
 
 A 4th-year Computer Science student majoring in Software Engineering with experience in frontend development and web and mobile applications. Has empathy connecting with user needs and translating stakeholder feedback and product requirements into user-centered interfaces and application workflows, with additional exposure to AI-enabled systems and collaborative software development.
 
@@ -78,6 +78,6 @@ An applicant tracking and evaluation platform for university HR. ARKIVE reads r√
 
 ## üåê Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-asvg18.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://aerron0gumarao.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aerron-sander-v-gumarao-38487b349/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aerronsandergumarao@gmail.com)
